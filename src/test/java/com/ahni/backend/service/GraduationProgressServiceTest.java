@@ -75,6 +75,30 @@ class GraduationProgressServiceTest {
     }
 
     @Test
+    void coreCompletionIsReturnedButOtherPendingRulesStillBlockOverallCompletion() throws Exception {
+        var authUserId = UUID.randomUUID();
+        var student = student(authUserId);
+        var policy = CoreGeneralProgressCalculatorTest.policy("소프트웨어융합공학과", 2024);
+        var department = policy.getDepartment();
+        var major = new StudentMajor(student, department, MajorType.PRIMARY);
+        var grades = List.of("GED2001", "GED3001", "GED5001", "GED6001").stream()
+            .map(code -> new StudentGrade(student,
+                new Course(null, code, code, new BigDecimal("3"), CourseCategory.GENERAL_EDUCATION),
+                2025, AcademicTerm.FIRST, GradeCode.P, new BigDecimal("3"), false, null)).toList();
+        when(studentRepository.findByAuthUserId(authUserId)).thenReturn(Optional.of(student));
+        when(studentMajorRepository.findAllByStudentAndDeletedAtIsNull(student)).thenReturn(List.of(major));
+        when(gradeRepository.findAllByStudent(student)).thenReturn(grades);
+        when(graduationRequirementRepository.findByDepartmentAndAdmissionYearAndMajorType(department, 2024, MajorType.PRIMARY))
+            .thenReturn(Optional.of(policy));
+        when(requiredCourseRepository.findAllActiveByGraduationRequirement(policy)).thenReturn(List.of());
+        var progress = graduationProgressService.getProgress(authUserId).getFirst();
+        assertThat(progress.coreGeneral().met()).isTrue();
+        assertThat(progress.coreGeneral().areas().completedAreas()).containsExactly(2, 3, 5, 6);
+        assertThat(progress.evaluationComplete()).isFalse();
+        assertThat(progress.requirementsMet()).isFalse();
+    }
+
+    @Test
     void 학생의_활성_전공별_학점_충족도를_계산한다() {
         UUID authUserId = UUID.randomUUID();
         Department department = new Department("소프트웨어융합공학과");

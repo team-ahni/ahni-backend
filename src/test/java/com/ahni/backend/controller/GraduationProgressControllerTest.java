@@ -1,6 +1,7 @@
 package com.ahni.backend.controller;
 
 import com.ahni.backend.config.SecurityConfiguration;
+import com.ahni.backend.dto.CoreGeneralProgressResponse;
 import com.ahni.backend.dto.CreditProgressResponse;
 import com.ahni.backend.dto.DepartmentResponse;
 import com.ahni.backend.dto.GraduationCreditProgressResponse;
@@ -52,6 +53,9 @@ class GraduationProgressControllerTest {
         mockMvc.perform(get("/api/v1/graduation-progress")
                 .with(jwt().jwt(token -> token.subject(AUTH_USER_ID.toString()))))
             .andExpect(status().isOk())
+            .andExpect(jsonPath("$[0].coreGeneral.met").value(false))
+            .andExpect(jsonPath("$[0].coreGeneral.areas.allowedAreas[0]").value(2))
+            .andExpect(jsonPath("$[0].coreGeneral.designated.completedCourseCount").value(0))
             .andExpect(jsonPath("$[0].majorType").value("PRIMARY"))
             .andExpect(jsonPath("$[0].department.name")
                 .value("소프트웨어융합공학과"))
@@ -102,7 +106,10 @@ class GraduationProgressControllerTest {
             2024,
             "PRIMARY",
             department,
-            credits, List.of(), false
+            credits, List.of(), false, false,
+            new CoreGeneralProgressResponse(false,
+                new CoreGeneralProgressResponse.Designated(4, 0, progress("12.0", "0.0", "12.0", false), false),
+                new CoreGeneralProgressResponse.Areas(List.of(2, 3, 5, 6), List.of(), 4, progress("12.0", "0.0", "12.0", false), false))
         );
     }
 
