@@ -85,14 +85,16 @@ public class GraduationProgressService {
         var credits = GraduationProgressCalculator.calculate(requirement, grades, recognitionLinks);
         var requiredCourses = RequiredCourseProgressCalculator.calculate(requiredCourseRepository.findAllActiveByGraduationRequirement(requirement), grades);
 
+        var coreGeneral = CoreGeneralProgressCalculator.calculate(requirement, grades);
+
         return new GraduationProgressResponse(
             requirement.getEntityId(),
             requirement.getAdmissionYear(),
             requirement.getMajorType().name(),
             new DepartmentResponse(department.getEntityId(), department.getName()),
             credits, requiredCourses,
-            requirement.isEvaluationComplete() && credits.total().met() && credits.department().met() && credits.foundation().met() && credits.general().met() && requiredCourses.stream().allMatch(com.ahni.backend.dto.RequiredCourseProgressResponse::completed),
-            requirement.isEvaluationComplete()
+            requirement.isEvaluationComplete() && (coreGeneral == null || coreGeneral.met()) && credits.total().met() && credits.department().met() && credits.foundation().met() && credits.general().met() && requiredCourses.stream().allMatch(com.ahni.backend.dto.RequiredCourseProgressResponse::completed),
+            requirement.isEvaluationComplete(), coreGeneral
         );
     }
 }
