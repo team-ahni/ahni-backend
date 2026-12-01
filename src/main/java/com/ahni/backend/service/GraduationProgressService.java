@@ -82,10 +82,18 @@ public class GraduationProgressService {
             )
             .orElseThrow(GraduationRequirementNotFoundException::new);
         Department department = requirement.getDepartment();
-        var credits = GraduationProgressCalculator.calculate(requirement, grades, recognitionLinks);
-        var requiredCourses = RequiredCourseProgressCalculator.calculate(requiredCourseRepository.findAllActiveByGraduationRequirement(requirement), grades);
-
+        var assignments = requiredCourseRepository.findAllActiveByGraduationRequirement(requirement);
+        var evaluated = GraduationPolicyEvaluator.evaluate(requirement, assignments, grades);
+        var credits = evaluated == null ? GraduationProgressCalculator.calculate(requirement, grades, recognitionLinks)
+            : evaluated.credits(requirement, grades, recognitionLinks);
+        var requiredCourses = evaluated == null ? RequiredCourseProgressCalculator.calculate(assignments, grades)
+            : evaluated.requiredCourses(assignments, grades);
         var coreGeneral = CoreGeneralProgressCalculator.calculate(requirement, grades);
+        boolean knownRulesMet = (evaluated == null || evaluated.response().met()) && (coreGeneral == null || coreGeneral.met())
+            && credits.total().met() && credits.department().met() && credits.foundation().met() && credits.general().met()
+            && requiredCourses.stream().allMatch(com.ahni.backend.dto.RequiredCourseProgressResponse::completed);
+        // A fully satisfied record needs no personal exemption; missing records remain reviewable, never auto-waived.
+        boolean evaluationComplete = evaluated == null ? requirement.isEvaluationComplete() : knownRulesMet;
 
         return new GraduationProgressResponse(
             requirement.getEntityId(),
@@ -93,8 +101,8 @@ public class GraduationProgressService {
             requirement.getMajorType().name(),
             new DepartmentResponse(department.getEntityId(), department.getName()),
             credits, requiredCourses,
-            requirement.isEvaluationComplete() && (coreGeneral == null || coreGeneral.met()) && credits.total().met() && credits.department().met() && credits.foundation().met() && credits.general().met() && requiredCourses.stream().allMatch(com.ahni.backend.dto.RequiredCourseProgressResponse::completed),
-            requirement.isEvaluationComplete(), coreGeneral
+            evaluationComplete && knownRulesMet,
+            evaluationComplete, coreGeneral, evaluated == null ? null : evaluated.response()
         );
     }
 }

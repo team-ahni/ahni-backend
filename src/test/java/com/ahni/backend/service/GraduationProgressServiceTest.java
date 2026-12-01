@@ -75,6 +75,23 @@ class GraduationProgressServiceTest {
     }
 
     @Test
+    void completeReviewedRecordCanFinishWhileDatabaseFlagRemainsHistorical() throws Exception {
+        var authUserId=UUID.randomUUID();var student=student(authUserId);
+        var policy=GraduationPolicyEvaluatorTest.policy("메카트로닉스공학과",2024);var department=policy.getDepartment();
+        var grades=GraduationPolicyEvaluatorTest.completeGrades(policy,student);
+        when(studentRepository.findByAuthUserId(authUserId)).thenReturn(Optional.of(student));
+        when(studentMajorRepository.findAllByStudentAndDeletedAtIsNull(student)).thenReturn(List.of(new StudentMajor(student,department,MajorType.PRIMARY)));
+        when(gradeRepository.findAllByStudent(student)).thenReturn(grades);
+        when(curriculumCourseRepository.findPublishedRecognitionLinks(List.of(department.getEntityId()),List.of(2026))).thenReturn(GraduationPolicyEvaluatorTest.recognitionLinks(policy,grades));
+        when(graduationRequirementRepository.findByDepartmentAndAdmissionYearAndMajorType(department,2024,MajorType.PRIMARY)).thenReturn(Optional.of(policy));
+        when(requiredCourseRepository.findAllActiveByGraduationRequirement(policy)).thenReturn(GraduationPolicyEvaluatorTest.assignments(policy));
+        var progress=graduationProgressService.getProgress(authUserId).getFirst();
+        assertThat(progress.requirementsMet()).isTrue(); assertThat(progress.evaluationComplete()).isTrue();
+        assertThat(progress.policyEvaluation().reviewReasons()).isEmpty();
+        assertThat(policy.isEvaluationComplete()).isFalse();
+    }
+
+    @Test
     void coreCompletionIsReturnedButOtherPendingRulesStillBlockOverallCompletion() throws Exception {
         var authUserId = UUID.randomUUID();
         var student = student(authUserId);

@@ -33,7 +33,7 @@ public class GraduationProgressController {
 
     @Operation(
         summary = "내 졸업요건 학점 충족도 조회",
-        description = "[인증 O] 학과·입학년도·전공유형별 졸업요건을 선택합니다. 전공 학점은 해당 학과의 공개 교과과정과 성적 수강연도·과목이 일치할 때 인정합니다. 총학점은 중복 합산하지 않습니다. 대체된 성적과 F/NP는 이수로 인정하지 않으며 P/RPL은 인정합니다. 승인된 주전공 HWP 정책은 핵심교양 지정 6과목 중 4과목 또는 GED 서로 다른 4영역(소융 24학번부터 2·3·5·6)을 각각 12학점으로 판정합니다. 두 방법의 실적은 합산하지 않습니다. 나머지 선택·대체 조건은 evaluationComplete가 false인 동안 최종 충족을 보류합니다. 전공별 안내이며 학교의 복수전공 중복 인정이나 최종 졸업 판정은 아닙니다.",
+        description = "[인증 O] 학과·입학년도·전공유형별 졸업요건을 선택합니다. 전공 학점은 해당 학과의 공개 교과과정과 성적 수강연도·과목이 일치할 때 인정합니다. 총학점은 중복 합산하지 않습니다. 대체된 성적과 F/NP는 이수로 인정하지 않으며 P/RPL은 인정합니다. 승인된 주전공 HWP 정책은 핵심교양 지정 6과목 중 4과목 또는 GED 서로 다른 4영역(소융 24학번부터 2·3·5·6)을 각각 12학점으로 판정합니다. 두 방법의 실적은 합산하지 않습니다. policyEvaluation은 검토된 주전공의 영어·대체 이수·중점/기초/계열/핵심교양 판정을 제공합니다. 메카 24학번 교양은 사용자 확정한 40학점을 적용합니다. 모든 조건과 학점을 충족하면 입력 당시의 기준 evaluationComplete 값과 별개로 진행률의 evaluationComplete 및 requirementsMet가 true가 됩니다. 미충족 항목을 개인 이력 없이 자동 면제하지 않습니다. 지원되지 않거나 관리자가 변경한 정책은 기존 보류를 유지합니다. 전공별 안내이며 학교의 복수전공 중복 인정이나 최종 졸업 판정은 아닙니다.",
         security = @SecurityRequirement(name = "bearerAuth")
     )
     @ApiResponses({
@@ -78,6 +78,7 @@ public class GraduationProgressController {
                         "requiredCourses": [],
                         "requirementsMet": false,
                         "evaluationComplete": false,
+                        "policyEvaluation": null,
                         "coreGeneral": {
                           "met": false,
                           "designated": {

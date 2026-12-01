@@ -1,0 +1,6812 @@
+{
+  "version": "primary-2026-12-01",
+  "importBatch": "primary-hwp-2026-11-25",
+  "decisions": [
+    "단일 주전공 23개 정책. 반도체 22·23학번 제외.",
+    "메카 24학번 교양40/기초11 사용자 승인. 커리어디자인2 임의 추가 없음.",
+    "금융·산경·반도체 영어는 GEB1107만. 메카·소융은 GEB1107/1108/1109 택1.",
+    "메카 프로네시스 실제코드 GEB1116→GEB1117 사용자 승인.",
+    "HCI ITC4604/4605 및 DB ITC3401/3407/3409 사용자 제공 개설기록과 원문 대조.",
+    "소융 22~24학번 전필은 유지하고 25학번 이후 종별변경을 과거 학번에 소급 면제하지 않음. 확인된 새 코드는 대체 후보로 연결. C언어응용 원문의 불완전한 ITC22는 2026-12-02 사용자 제공 개설표로 ITC2212임을 확인. 2025-1부터 ITC2207의 대체 이수로 인정.",
+    "개인 휴복학·재입학 관련 면제는 자동 적용하지 않음.",
+    "금융 마케팅→기초경영경제수학은 원문26학번 범위만 연결.",
+    "원문에 시행학기 없는 반도체·산경 계열교양 대체는 학기 제한을 임의 생성하지 않음."
+  ],
+  "policies": [
+    {
+      "department": "금융투자학과",
+      "admissionYear": 2022,
+      "expectedFixed": [
+        {
+          "code": "BNF1101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2301",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF4401",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2501",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "BNF1101",
+          "name": "재무관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF1101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2201",
+          "name": "금융시장론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2301",
+          "name": "회계원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2301",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2303",
+              "fromYear": 2024
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF4401",
+          "name": "금융실무영어",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF4401",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2501",
+          "name": "마케팅원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2501",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "CBA1102",
+          "name": "경영학원론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "CBA1102",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "CBA1104",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "CBA1104",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2902",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF2903",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1001",
+          "name": "경제학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "BNF1001",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1002",
+          "name": "금융계량분석",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "BNF1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1002",
+          "name": "경영자료처리이론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1903",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF1904",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "금융투자학과",
+      "admissionYear": 2023,
+      "expectedFixed": [
+        {
+          "code": "BNF1101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2303",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF4401",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2501",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "BNF1101",
+          "name": "재무관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF1101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2201",
+          "name": "금융시장론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2303",
+          "name": "회계원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2301",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2303",
+              "fromYear": 2024
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF4401",
+          "name": "금융실무영어",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF4401",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2501",
+          "name": "마케팅원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2501",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "CBA1102",
+          "name": "경영학원론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "CBA1102",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "CBA1104",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "CBA1104",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2902",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF2903",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1001",
+          "name": "경제학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "BNF1001",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1002",
+          "name": "금융계량분석",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "BNF1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1002",
+          "name": "경영자료처리이론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1903",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF1904",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "금융투자학과",
+      "admissionYear": 2024,
+      "expectedFixed": [
+        {
+          "code": "BNF1101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2303",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF4401",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2501",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "BNF1101",
+          "name": "재무관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF1101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2201",
+          "name": "금융시장론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2303",
+          "name": "회계원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2301",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2303",
+              "fromYear": 2024
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF4401",
+          "name": "금융실무영어",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF4401",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2501",
+          "name": "마케팅원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2501",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "CBA1102",
+          "name": "경영학원론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "CBA1102",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "CBA1104",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "CBA1104",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2902",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF2903",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1001",
+          "name": "경제학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "BNF1001",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1002",
+          "name": "금융계량분석",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "BNF1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1002",
+          "name": "경영자료처리이론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1903",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF1904",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "금융투자학과",
+      "admissionYear": 2025,
+      "expectedFixed": [
+        {
+          "code": "BNF1101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2303",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF4401",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2501",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "BNF1902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "BNF1903",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "BNF2901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "BNF2902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "BNF1101",
+          "name": "재무관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF1101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2201",
+          "name": "금융시장론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2303",
+          "name": "회계원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2301",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2303",
+              "fromYear": 2024
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF4401",
+          "name": "금융실무영어",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF4401",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2501",
+          "name": "마케팅원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2501",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1901",
+          "name": "경제학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF1001",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1902",
+          "name": "경영학원론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "CBA1102",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1903",
+          "name": "경영자료분석론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1903",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF1904",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2901",
+          "name": "금융계량분석",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2902",
+          "name": "통계학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "CBA1104",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2902",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF2903",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "금융투자학과",
+      "admissionYear": 2026,
+      "expectedFixed": [
+        {
+          "code": "BNF1101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2303",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF4401",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF2605",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "BNF1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "BNF1902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "BNF1904",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "BNF2901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "BNF2903",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "BNF1101",
+          "name": "재무관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF1101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2201",
+          "name": "금융시장론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2303",
+          "name": "회계원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2301",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2303",
+              "fromYear": 2024
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF4401",
+          "name": "금융실무영어",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF4401",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2605",
+          "name": "기초 경영경제수학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF2501",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2605",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1901",
+          "name": "경제학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF1001",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1902",
+          "name": "경영학원론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "CBA1102",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF1904",
+          "name": "R과 데이터 시각화",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF1903",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF1904",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2901",
+          "name": "금융계량분석",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "BNF1002",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "BNF2903",
+          "name": "R 통계분석",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "CBA1104",
+              "fromYear": 0
+            },
+            {
+              "code": "BNF2902",
+              "fromYear": 2025
+            },
+            {
+              "code": "BNF2903",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "메카트로닉스공학과",
+      "admissionYear": 2022,
+      "expectedFixed": [
+        {
+          "code": "MCT1602",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2102",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2601",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT9006",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1142",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "MCT1602",
+          "name": "컴퓨터프로그래밍",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT1601",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1602",
+              "fromYear": 2021
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2101",
+          "name": "정역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2102",
+          "name": "재료역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2102",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2103",
+          "name": "CAD/CAM",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2601",
+          "name": "회로이론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2601",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT9006",
+          "name": "공학프로젝트 4",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT9004",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT9006",
+              "fromYear": 2022
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1142",
+          "name": "미래사회와 소프트웨어-이공계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1142",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1001",
+          "name": "일반수학1",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1002",
+          "name": "일반수학2",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1002",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT1001",
+          "name": "디지털논리회로",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MCT1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2002",
+          "name": "일반역학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MCT2002",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2001",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MCT2001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "메카트로닉스공학과",
+      "admissionYear": 2023,
+      "expectedFixed": [
+        {
+          "code": "MCT1602",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2102",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2601",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT9006",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1142",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "MCT1602",
+          "name": "컴퓨터프로그래밍",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT1601",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1602",
+              "fromYear": 2021
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2101",
+          "name": "정역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2102",
+          "name": "재료역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2102",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2103",
+          "name": "CAD/CAM",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2601",
+          "name": "회로이론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2601",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT9006",
+          "name": "공학프로젝트 4",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT9004",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT9006",
+              "fromYear": 2022
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1142",
+          "name": "미래사회와 소프트웨어-이공계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1142",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1001",
+          "name": "일반수학1",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1002",
+          "name": "일반수학2",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1002",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT1001",
+          "name": "디지털논리회로",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MCT1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2002",
+          "name": "일반역학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MCT2002",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2001",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MCT2001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "메카트로닉스공학과",
+      "admissionYear": 2024,
+      "expectedFixed": [
+        {
+          "code": "MCT1602",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2102",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2601",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT9006",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1142",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "MCT1602",
+          "name": "컴퓨터프로그래밍",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT1601",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1602",
+              "fromYear": 2021
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2101",
+          "name": "정역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2102",
+          "name": "재료역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2102",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2103",
+          "name": "CAD/CAM",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2601",
+          "name": "회로이론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2601",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT9006",
+          "name": "공학프로젝트 4",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT9004",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT9006",
+              "fromYear": 2022
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1142",
+          "name": "미래사회와 소프트웨어-이공계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1142",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1001",
+          "name": "일반수학1",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1002",
+          "name": "일반수학2",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1002",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT1001",
+          "name": "디지털논리회로",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MCT1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2002",
+          "name": "일반역학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MCT2002",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2001",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MCT2001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "메카트로닉스공학과",
+      "admissionYear": 2025,
+      "expectedFixed": [
+        {
+          "code": "MCT1602",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2102",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2601",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT9006",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MTH1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MTH1902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MCT1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MCT2902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MCT2901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1142",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "MCT1602",
+          "name": "컴퓨터프로그래밍",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT1601",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1602",
+              "fromYear": 2021
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2101",
+          "name": "정역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2102",
+          "name": "재료역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2102",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2103",
+          "name": "CAD/CAM",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2601",
+          "name": "회로이론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2601",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT9006",
+          "name": "공학프로젝트 4",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT9004",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT9006",
+              "fromYear": 2022
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1901",
+          "name": "일반수학 1",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1902",
+          "name": "일반수학 2",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1002",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT1901",
+          "name": "디지털논리회로",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2902",
+          "name": "일반역학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2002",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2901",
+          "name": "통계학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1142",
+          "name": "미래사회와 소프트웨어-이공계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1142",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "메카트로닉스공학과",
+      "admissionYear": 2026,
+      "expectedFixed": [
+        {
+          "code": "MCT1602",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2101",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2102",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT2601",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MCT9006",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MTH1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MTH1902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MCT1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MCT2902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MCT2901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1142",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "MCT1602",
+          "name": "컴퓨터프로그래밍",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT1601",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1602",
+              "fromYear": 2021
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2101",
+          "name": "정역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2101",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2102",
+          "name": "재료역학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2102",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2103",
+          "name": "CAD/CAM",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2601",
+          "name": "회로이론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2601",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT9006",
+          "name": "공학프로젝트 4",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT9004",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT9006",
+              "fromYear": 2022
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1901",
+          "name": "일반수학 1",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1902",
+          "name": "일반수학 2",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1002",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT1901",
+          "name": "디지털논리회로",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2902",
+          "name": "일반역학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2002",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2902",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MCT2901",
+          "name": "통계학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MCT2001",
+              "fromYear": 0
+            },
+            {
+              "code": "MCT2901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1142",
+          "name": "미래사회와 소프트웨어-이공계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1142",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "반도체산업융합학과",
+      "admissionYear": 2024,
+      "expectedFixed": [
+        {
+          "code": "SEG1003",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG2002",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG2004",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG2006",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1142",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "SEG1003",
+          "name": "컴퓨터프로그래밍",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG1003",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2002",
+          "name": "반도체재료물성",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2002",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2004",
+          "name": "회로이론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2004",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2006",
+          "name": "반도체소자",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2006",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1142",
+          "name": "미래사회와 소프트웨어-이공계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1142",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG1001",
+          "name": "반도체개론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SEG1001",
+              "fromYear": 0
+            },
+            {
+              "code": "SEG1901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1001",
+          "name": "일반수학1",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1002",
+          "name": "일반수학2",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1002",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1902",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2001",
+          "name": "일반물리학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SEG2001",
+              "fromYear": 0
+            },
+            {
+              "code": "SEG2901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2005",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SEG2005",
+              "fromYear": 0
+            },
+            {
+              "code": "SEG2905",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "반도체산업융합학과",
+      "admissionYear": 2025,
+      "expectedFixed": [
+        {
+          "code": "SEG1003",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG2002",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG2004",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG2006",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MTH1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MTH1902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SEG2901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SEG2905",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1142",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "SEG1003",
+          "name": "컴퓨터프로그래밍",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG1003",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2002",
+          "name": "반도체재료물성",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2002",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2004",
+          "name": "회로이론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2004",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2006",
+          "name": "반도체소자",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2006",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG1901",
+          "name": "반도체개론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG1001",
+              "fromYear": 0
+            },
+            {
+              "code": "SEG1901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1901",
+          "name": "일반수학 1",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1902",
+          "name": "일반수학 2",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1002",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1902",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2901",
+          "name": "일반물리학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2001",
+              "fromYear": 0
+            },
+            {
+              "code": "SEG2901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2905",
+          "name": "통계학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2005",
+              "fromYear": 0
+            },
+            {
+              "code": "SEG2905",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1142",
+          "name": "미래사회와 소프트웨어-이공계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1142",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "반도체산업융합학과",
+      "admissionYear": 2026,
+      "expectedFixed": [
+        {
+          "code": "SEG1003",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG2002",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG2004",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG2006",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SEG1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MTH1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "MTH1902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SEG2901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SEG2905",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1142",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "SEG1003",
+          "name": "컴퓨터프로그래밍",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG1003",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2002",
+          "name": "반도체재료물성",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2002",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2004",
+          "name": "회로이론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2004",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2006",
+          "name": "반도체소자",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2006",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG1901",
+          "name": "반도체개론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG1001",
+              "fromYear": 0
+            },
+            {
+              "code": "SEG1901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1901",
+          "name": "일반수학 1",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1902",
+          "name": "일반수학 2",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1002",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1902",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2901",
+          "name": "일반물리학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2001",
+              "fromYear": 0
+            },
+            {
+              "code": "SEG2901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SEG2905",
+          "name": "통계학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SEG2005",
+              "fromYear": 0
+            },
+            {
+              "code": "SEG2905",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1142",
+          "name": "미래사회와 소프트웨어-이공계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1142",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "산업경영학과",
+      "admissionYear": 2022,
+      "expectedFixed": [
+        {
+          "code": "SIM1104",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1403",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM2104",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3304",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "SIM1104",
+          "name": "경영정보론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1104",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1201",
+          "name": "마케팅원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1403",
+          "name": "조직행동론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1403",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2104",
+          "name": "재무관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM2104",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2105",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3103",
+          "name": "생산운영관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3304",
+          "name": "빅데이터관리와 응용",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3304",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1004",
+          "name": "산업경영의이해",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1004",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1904",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1002",
+          "name": "경영자료처리이론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1902",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "CBA1107",
+          "name": "기업법",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "CBA1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1003",
+          "name": "글로벌경제학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1003",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1006",
+          "name": "사회학의이해",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1006",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2501",
+              "fromYear": 2023
+            },
+            {
+              "code": "SIM2901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "산업경영학과",
+      "admissionYear": 2023,
+      "expectedFixed": [
+        {
+          "code": "SIM1104",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1403",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM2104",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3304",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "SIM1104",
+          "name": "경영정보론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1104",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1201",
+          "name": "마케팅원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1403",
+          "name": "조직행동론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1403",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2104",
+          "name": "재무관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM2104",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2105",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3103",
+          "name": "생산운영관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3304",
+          "name": "빅데이터관리와 응용",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3304",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1004",
+          "name": "산업경영의이해",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1004",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1904",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1002",
+          "name": "경영자료처리이론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1902",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "CBA1107",
+          "name": "기업법",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "CBA1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1003",
+          "name": "글로벌경제학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1003",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2501",
+          "name": "리더십의이해",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1006",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2501",
+              "fromYear": 2023
+            },
+            {
+              "code": "SIM2901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "산업경영학과",
+      "admissionYear": 2024,
+      "expectedFixed": [
+        {
+          "code": "SIM1104",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1403",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM2104",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3304",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "SIM1104",
+          "name": "경영정보론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1104",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1201",
+          "name": "마케팅원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1403",
+          "name": "조직행동론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1403",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2104",
+          "name": "재무관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM2104",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2105",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3103",
+          "name": "생산운영관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3304",
+          "name": "빅데이터관리와 응용",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3304",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1004",
+          "name": "산업경영의이해",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1004",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1904",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1002",
+          "name": "경영자료처리이론",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1902",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "CBA1107",
+          "name": "기업법",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "CBA1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1003",
+          "name": "글로벌경제학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1003",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2501",
+          "name": "리더십의이해",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "SIM1006",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2501",
+              "fromYear": 2023
+            },
+            {
+              "code": "SIM2901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "산업경영학과",
+      "admissionYear": 2025,
+      "expectedFixed": [
+        {
+          "code": "SIM1104",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1403",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM2104",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3304",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1904",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SIM1902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SIM3901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SIM1903",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SIM2901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "SIM1104",
+          "name": "경영정보론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1104",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1201",
+          "name": "마케팅원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1403",
+          "name": "조직행동론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1403",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2104",
+          "name": "재무관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM2104",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2105",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3103",
+          "name": "생산운영관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3304",
+          "name": "빅데이터관리와 응용",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3304",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1904",
+          "name": "경영학원론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1004",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1904",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1902",
+          "name": "경영자료처리이론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1902",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3901",
+          "name": "기업법",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3901",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM3902",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1903",
+          "name": "글로벌 경제학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1903",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2902",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2901",
+          "name": "리더십의 이해",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1006",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2501",
+              "fromYear": 2023
+            },
+            {
+              "code": "SIM2901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "산업경영학과",
+      "admissionYear": 2026,
+      "expectedFixed": [
+        {
+          "code": "SIM1104",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1403",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM2105",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3103",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM3304",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "SIM1904",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SIM1902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SIM3902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SIM2902",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "SIM2901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1141",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "SIM1104",
+          "name": "경영정보론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1104",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1201",
+          "name": "마케팅원론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1201",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1403",
+          "name": "조직행동론",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1403",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2105",
+          "name": "기업회계와 재무",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM2104",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2105",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3103",
+          "name": "생산운영관리",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3103",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3304",
+          "name": "빅데이터관리와 응용",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3304",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1904",
+          "name": "경영학원론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1004",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1904",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM1902",
+          "name": "경영자료처리이론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1002",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM1902",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM3902",
+          "name": "통계의 기초",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM3901",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM3902",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2902",
+          "name": "경제학원론",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1903",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2902",
+              "fromYear": 2026
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "SIM2901",
+          "name": "리더십의 이해",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "SIM1006",
+              "fromYear": 0
+            },
+            {
+              "code": "SIM2501",
+              "fromYear": 2023
+            },
+            {
+              "code": "SIM2901",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1141",
+          "name": "미래사회와 소프트웨어-인문사회계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1141",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "소프트웨어융합공학과",
+      "admissionYear": 2022,
+      "expectedFixed": [
+        {
+          "code": "ITC1201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC1202",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC2209",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC2207",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1143",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "ITC1201",
+          "name": "컴퓨터공학기초",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC1201",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1208",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1202",
+          "name": "객체지향프로그래밍 1",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC1202",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1209",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2209",
+          "name": "자료구조와 알고리즘",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC2209",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2211",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2207",
+          "name": "C언어응용",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC2207",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2212",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1143",
+          "name": "미래사회와 소프트웨어-IT계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1143",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1001",
+          "name": "일반수학1",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1003",
+          "name": "AI와수학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ITC1003",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1903",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ACE1312",
+          "name": "이산수학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ACE1312",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1912",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ACE2105",
+          "name": "선형대수",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ACE2105",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2905",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ACE2104",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ACE2104",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2904",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "소프트웨어융합공학과",
+      "admissionYear": 2023,
+      "expectedFixed": [
+        {
+          "code": "ITC1201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC1202",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC2209",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC2207",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1143",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "ITC1201",
+          "name": "컴퓨터공학기초",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC1201",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1208",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1202",
+          "name": "객체지향프로그래밍 1",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC1202",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1209",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2209",
+          "name": "자료구조와 알고리즘",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC2209",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2211",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2207",
+          "name": "C언어응용",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC2207",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2212",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1143",
+          "name": "미래사회와 소프트웨어-IT계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1143",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1001",
+          "name": "일반수학1",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1003",
+          "name": "AI와수학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ITC1003",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1903",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ACE1312",
+          "name": "이산수학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ACE1312",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1912",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ACE2105",
+          "name": "선형대수",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ACE2105",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2905",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ACE2104",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ACE2104",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2904",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "소프트웨어융합공학과",
+      "admissionYear": 2024,
+      "expectedFixed": [
+        {
+          "code": "ITC1201",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC1202",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC2209",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC2207",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1143",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 40,
+        "foundation": 0
+      },
+      "requirements": [
+        {
+          "code": "ITC1201",
+          "name": "컴퓨터공학기초",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC1201",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1208",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1202",
+          "name": "객체지향프로그래밍 1",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC1202",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1209",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2209",
+          "name": "자료구조와 알고리즘",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC2209",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2211",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2207",
+          "name": "C언어응용",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC2207",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2212",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1143",
+          "name": "미래사회와 소프트웨어-IT계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1143",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1116",
+          "name": "프로네시스세미나",
+          "group": "BASIC",
+          "minCredit": 2,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1001",
+          "name": "일반수학1",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1003",
+          "name": "AI와수학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ITC1003",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1903",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ACE1312",
+          "name": "이산수학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ACE1312",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1912",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ACE2105",
+          "name": "선형대수",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ACE2105",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2905",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ACE2104",
+          "name": "통계학",
+          "group": "TRACK",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "ACE2104",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2904",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 15,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "소프트웨어융합공학과",
+      "admissionYear": 2025,
+      "expectedFixed": [
+        {
+          "code": "ITC3409",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC3604",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC4605",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC3410",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MTH1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "ITC1903",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "ITC1912",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "ITC2905",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "ITC2904",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1143",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "ITC3409",
+          "name": "데이터베이스",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC3401",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC3407",
+              "fromYear": 2020
+            },
+            {
+              "code": "ITC3409",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC3604",
+          "name": "소프트웨어공학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC3601",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC3604",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC4605",
+          "name": "HCI",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC4604",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC4605",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC3410",
+          "name": "컴퓨터네트워크",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC3408",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC3410",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1901",
+          "name": "일반수학 1",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1903",
+          "name": "AI와 수학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC1003",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1903",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1912",
+          "name": "이산수학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ACE1312",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1912",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2905",
+          "name": "선형대수",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ACE2105",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2905",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2904",
+          "name": "통계학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ACE2104",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2904",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1143",
+          "name": "미래사회와 소프트웨어-IT계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1143",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    },
+    {
+      "department": "소프트웨어융합공학과",
+      "admissionYear": 2026,
+      "expectedFixed": [
+        {
+          "code": "ITC3409",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC3604",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC4605",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "ITC3410",
+          "category": "MAJOR_REQUIRED"
+        },
+        {
+          "code": "MTH1901",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "ITC1903",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "ITC1912",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "ITC2905",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "ITC2904",
+          "category": "MAJOR_FOUNDATION"
+        },
+        {
+          "code": "GEB1112",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1126",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1143",
+          "category": "GENERAL_REQUIRED"
+        },
+        {
+          "code": "GEB1117",
+          "category": "GENERAL_REQUIRED"
+        }
+      ],
+      "minimums": {
+        "total": 126,
+        "department": 65,
+        "general": 25,
+        "foundation": 15
+      },
+      "requirements": [
+        {
+          "code": "ITC3409",
+          "name": "데이터베이스",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC3401",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC3407",
+              "fromYear": 2020
+            },
+            {
+              "code": "ITC3409",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC3604",
+          "name": "소프트웨어공학",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC3601",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC3604",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC4605",
+          "name": "HCI",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC4604",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC4605",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC3410",
+          "name": "컴퓨터네트워크",
+          "group": "MAJOR",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC3408",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC3410",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "MTH1901",
+          "name": "일반수학 1",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "MTH1001",
+              "fromYear": 0
+            },
+            {
+              "code": "MTH1901",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1903",
+          "name": "AI와 수학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ITC1003",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1903",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC1912",
+          "name": "이산수학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ACE1312",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC1912",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2905",
+          "name": "선형대수",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ACE2105",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2905",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ITC2904",
+          "name": "통계학",
+          "group": "FOUNDATION",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "ACE2104",
+              "fromYear": 0
+            },
+            {
+              "code": "ITC2904",
+              "fromYear": 2025
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1112",
+          "name": "크로스오버 1 : 인간의 탐색",
+          "group": "FOCUS",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1112",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1126",
+          "name": "문제해결을 위한 글쓰기",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1126",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1143",
+          "name": "미래사회와 소프트웨어-IT계열",
+          "group": "BASIC",
+          "minCredit": 3.0,
+          "accepted": [
+            {
+              "code": "GEB1143",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "GEB1117",
+          "name": "커리어 디자인 1",
+          "group": "BASIC",
+          "minCredit": 2.0,
+          "accepted": [
+            {
+              "code": "GEB1116",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1117",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        },
+        {
+          "code": "ENGLISH",
+          "name": "의사소통 영어",
+          "group": "BASIC",
+          "minCredit": 3,
+          "accepted": [
+            {
+              "code": "GEB1107",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1108",
+              "fromYear": 0
+            },
+            {
+              "code": "GEB1109",
+              "fromYear": 0
+            }
+          ],
+          "waived": false
+        }
+      ],
+      "generalMinimums": {
+        "FOCUS": 2,
+        "BASIC": 11,
+        "TRACK": 0,
+        "CORE": 12
+      }
+    }
+  ]
+}
