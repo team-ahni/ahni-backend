@@ -58,3 +58,5 @@ Email confirmation proves control of an allowed address, not current enrollment.
 주전공 HWP 기준 23개 정책은 [입력 기록](../development/primary-graduation-policies.md)에 따릅니다. 25학번부터 전공 65와 전공기초 15를 별도로 저장·계산합니다. 선택·대체 규칙이 자동화되지 않은 입력 정책은 evaluationComplete=false이며 전체 충족을 확정하지 않습니다.
 
 핵심교양은 승인된 주전공 HWP 정책의 지정 6과목 택4 또는 GED 서로 다른 4영역·12학점을 본인 유효 성적으로 판정합니다. 소융 24학번부터 GED2·3·5·6을 적용합니다. A/B 부분 실적은 합산하지 않으며 폐지 과목의 기존 이수도 인정합니다. 핵심교양 충족과 전체 판정 가능 여부는 독립적입니다. [상세 규칙](../development/primary-graduation-policies.md#핵심교양-자동-판정-2026-11-30).
+
+2026-12-01 검토된 주전공 규칙은 영어 택1, 프로네시스 대체, 입학연도별 세부 교양과 전공기초, 문서상 필수 제외·대체를 함께 계산합니다. 원 입력의 evaluationComplete=false는 변경하지 않고, 학생이 모든 명시 요건과 학점을 충족한 조회만 전체 충족을 표시합니다. 미충족 항목에 개인 이력 기반 면제를 임의 적용하지 않습니다. 메카24 교양40은 사용자 확정입니다. [실행 규칙과 호환성](../development/primary-graduation-policies.md#영어교양대체-판정-2026-12-01).

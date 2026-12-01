@@ -2,6 +2,7 @@ package com.ahni.backend.controller;
 
 import com.ahni.backend.config.SecurityConfiguration;
 import com.ahni.backend.dto.CoreGeneralProgressResponse;
+import com.ahni.backend.dto.GraduationPolicyProgressResponse;
 import com.ahni.backend.dto.CreditProgressResponse;
 import com.ahni.backend.dto.DepartmentResponse;
 import com.ahni.backend.dto.GraduationCreditProgressResponse;
@@ -53,6 +54,9 @@ class GraduationProgressControllerTest {
         mockMvc.perform(get("/api/v1/graduation-progress")
                 .with(jwt().jwt(token -> token.subject(AUTH_USER_ID.toString()))))
             .andExpect(status().isOk())
+            .andExpect(jsonPath("$[0].policyEvaluation.version").value("primary-2026-12-01"))
+            .andExpect(jsonPath("$[0].policyEvaluation.requirements[0].acceptedCodes[0]").value("GEB1107"))
+            .andExpect(jsonPath("$[0].policyEvaluation.reviewReasons[0]").value("학적 이력 확인 필요"))
             .andExpect(jsonPath("$[0].coreGeneral.met").value(false))
             .andExpect(jsonPath("$[0].coreGeneral.areas.allowedAreas[0]").value(2))
             .andExpect(jsonPath("$[0].coreGeneral.designated.completedCourseCount").value(0))
@@ -109,7 +113,10 @@ class GraduationProgressControllerTest {
             credits, List.of(), false, false,
             new CoreGeneralProgressResponse(false,
                 new CoreGeneralProgressResponse.Designated(4, 0, progress("12.0", "0.0", "12.0", false), false),
-                new CoreGeneralProgressResponse.Areas(List.of(2, 3, 5, 6), List.of(), 4, progress("12.0", "0.0", "12.0", false), false))
+                new CoreGeneralProgressResponse.Areas(List.of(2, 3, 5, 6), List.of(), 4, progress("12.0", "0.0", "12.0", false), false)),
+            new GraduationPolicyProgressResponse("primary-2026-12-01", false, List.of(),
+                List.of(new GraduationPolicyProgressResponse.Requirement("ENGLISH", "의사소통 영어", "BASIC", List.of("GEB1107", "GEB1108", "GEB1109"), null, BigDecimal.ZERO, false, false)),
+                List.of("학적 이력 확인 필요"))
         );
     }
 
