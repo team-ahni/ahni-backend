@@ -262,7 +262,7 @@ public class StudentController {
 
     @Operation(
         summary = "내 전공 구성 변경",
-        description = "[인증 O] JWT의 사용자 식별자로 주전공, 복수전공, 부전공 구성을 전체 교체합니다.",
+        description = "[인증 O] JWT의 사용자 식별자로 주전공, 복수전공, 부전공 구성을 전체 교체합니다. 복수·부전공 합격 연도·정규 학기는 입학연도와 별도로 함께 입력하며 같은 전공에서 생략하면 기존 값을 유지합니다. 명시적 clear 플래그로 합격 시점만 비울 수 있습니다. 학과 변경 시 기존 전공의 합격 시점을 새 전공으로 복사하지 않습니다.",
         security = @SecurityRequirement(name = "bearerAuth"),
         requestBody = @io.swagger.v3.oas.annotations.parameters.RequestBody(
             required = true,
@@ -273,7 +273,10 @@ public class StudentController {
                     {
                       "primaryDepartmentEntityId": "00000000-0000-0000-0000-000000000001",
                       "doubleMajorDepartmentEntityId": null,
-                      "minorDepartmentEntityId": "00000000-0000-0000-0000-000000000003"
+                      "minorDepartmentEntityId": "00000000-0000-0000-0000-000000000003",
+                      "minorAdmissionYear": 2025,
+                      "minorAdmissionTerm": "FIRST",
+                      "clearMinorAdmission": false
                     }
                     """)
             )

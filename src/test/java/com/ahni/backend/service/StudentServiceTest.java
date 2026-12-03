@@ -45,6 +45,23 @@ class StudentServiceTest {
     private StudentService studentService;
 
     @Test
+    void majorAdmissionCanBeSetPreservedByLegacyRequestAndExplicitlyCleared() {
+        var id=UUID.randomUUID();var student=new Student(id,"test@inha.edu",2023,EnrollmentStatus.ENROLLED,"학생");
+        var primary=new Department("주전공");var secondary=new Department("소프트웨어융합공학과");
+        var primaryMajor=new StudentMajor(student,primary,MajorType.PRIMARY);var second=new StudentMajor(student,secondary,MajorType.DOUBLE_MAJOR);
+        when(studentRepository.findByAuthUserId(id)).thenReturn(Optional.of(student));
+        when(departmentRepository.findByEntityId(primary.getEntityId())).thenReturn(Optional.of(primary));
+        when(departmentRepository.findByEntityId(secondary.getEntityId())).thenReturn(Optional.of(secondary));
+        when(studentMajorRepository.findAllByStudentAndDeletedAtIsNull(student)).thenReturn(List.of(primaryMajor,second));
+        var result=studentService.replaceMajors(id,new StudentMajorUpdateRequest(primary.getEntityId(),secondary.getEntityId(),null,2025,com.ahni.backend.domain.AcademicTerm.FIRST,null,null));
+        assertThat(result.doubleMajorAdmissionYear()).isEqualTo(2025);
+        studentService.replaceMajors(id,new StudentMajorUpdateRequest(primary.getEntityId(),secondary.getEntityId(),null));
+        assertThat(second.getAdmissionYear()).isEqualTo(2025);
+        studentService.replaceMajors(id,new StudentMajorUpdateRequest(primary.getEntityId(),secondary.getEntityId(),null,null,null,null,null,true,false));
+        assertThat(second.getAdmissionYear()).isNull();assertThat(second.getAdmissionTerm()).isNull();
+    }
+
+    @Test
     void 인증된_학생의_프로필을_조회한다() {
         UUID authUserId = UUID.randomUUID();
         Department department = new Department("소프트웨어융합공학과");
