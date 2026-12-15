@@ -1,6 +1,9 @@
 package com.ahni.backend.entity;
 
 import jakarta.persistence.*;
+import com.ahni.backend.domain.AcademicTerm;
+import java.time.Year;
+import java.time.ZoneId;
 import lombok.Getter;
 
 import java.time.Instant;
@@ -37,12 +40,33 @@ public class StudentMajor {
 
     private Instant deletedAt;
 
+    private Integer admissionYear;
+
+    @Enumerated(EnumType.STRING)
+    @Column(length = 20)
+    private AcademicTerm admissionTerm;
+
+    public void setAdmissionPeriod(Integer year, AcademicTerm term) {
+        if (year == null && term == null) return;
+        if (majorType == MajorType.PRIMARY || year == null || term == null
+            || year < student.getAdmissionYear() || year > Year.now(ZoneId.of("Asia/Seoul")).getValue()
+            || (term != AcademicTerm.FIRST && term != AcademicTerm.SECOND))
+            throw new IllegalArgumentException("복수·부전공 합격 연도와 정규 학기를 함께 확인해 주세요.");
+        this.admissionYear = year;
+        this.admissionTerm = term;
+    }
+
     protected StudentMajor() { }
 
     public StudentMajor(Student student, Department department, MajorType majorType) {
         this.student = student;
         this.department = department;
         this.majorType = majorType;
+    }
+
+    public void clearAdmissionPeriod() {
+        this.admissionYear = null;
+        this.admissionTerm = null;
     }
 
     public boolean isAssignedTo(Department department) {

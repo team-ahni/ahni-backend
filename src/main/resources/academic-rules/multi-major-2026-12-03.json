@@ -1,0 +1,137 @@
+{
+  "version": "multi-major-2026-12-03",
+  "scope": "기존 문서의 22~26학번, 반도체는 24~26. 교과과정 합격시점은 별도 데이터.",
+  "basis": [
+    "메카: 전과/복수전공/부전공 표. 부전공은 메카 전필18+전선3. 부전공 이수 시 주전공48은 해당 문서에 명시되지 않아 null.",
+    "소융: 이수학점은 입학년도, 교과과정은 다중전공 합격학기. 2021~24와2025부터 선수과목 분리.",
+    "반도체: 복수39=전필12+전선27, 부21=전필12+전선9.",
+    "금융: 학점표에서 주전공 완화39/48만 확인. 부전공 자체 학점과 선수과목은 임의 입력하지 않음.",
+    "산업경영: 복수/부전공 전용 기준이 없어 정책을 생성하지 않음.",
+    "같은 과목의 전공 간 중복 인정, 동시 복수/부전공, 개인 이력에 따른 면제는 자동 확정하지 않음."
+  ],
+  "policies": [
+    {
+      "department": "메카트로닉스공학과",
+      "entryFrom": 2022,
+      "entryThrough": 2026,
+      "primaryDoubleMinimum": 39,
+      "primaryMinorMinimum": null,
+      "doubleMinimum": 39,
+      "minorMinimum": 21,
+      "requiresAdmission": false,
+      "periods": [
+        {
+          "from": 2022,
+          "through": 2026,
+          "doubleRequired": [
+            "MCT1602",
+            "MCT2101",
+            "MCT2102",
+            "MCT2103",
+            "MCT2601",
+            "MCT9006"
+          ],
+          "minorRequired": [
+            "MCT1602",
+            "MCT2101",
+            "MCT2102",
+            "MCT2103",
+            "MCT2601",
+            "MCT9006"
+          ],
+          "doubleReviewReason": null
+        }
+      ]
+    },
+    {
+      "department": "반도체산업융합학과",
+      "entryFrom": 2024,
+      "entryThrough": 2026,
+      "primaryDoubleMinimum": 39,
+      "primaryMinorMinimum": 48,
+      "doubleMinimum": 39,
+      "minorMinimum": 21,
+      "requiresAdmission": false,
+      "periods": [
+        {
+          "from": 2024,
+          "through": 2026,
+          "doubleRequired": [
+            "SEG1003",
+            "SEG2002",
+            "SEG2004",
+            "SEG2006"
+          ],
+          "minorRequired": [
+            "SEG1003",
+            "SEG2002",
+            "SEG2004",
+            "SEG2006"
+          ],
+          "doubleReviewReason": null
+        }
+      ]
+    },
+    {
+      "department": "소프트웨어융합공학과",
+      "entryFrom": 2022,
+      "entryThrough": 2026,
+      "primaryDoubleMinimum": 39,
+      "primaryMinorMinimum": 48,
+      "doubleMinimum": 39,
+      "minorMinimum": 21,
+      "requiresAdmission": true,
+      "periods": [
+        {
+          "from": 2021,
+          "through": 2024,
+          "doubleRequired": [
+            "ITC1201",
+            "ITC1202",
+            "ITC2207",
+            "ITC2209",
+            "ACE1312",
+            "ACE2105"
+          ],
+          "minorRequired": [
+            "ITC1201",
+            "ITC1202",
+            "ITC2207",
+            "ITC2209"
+          ],
+          "doubleReviewReason": null
+        },
+        {
+          "from": 2025,
+          "through": 2026,
+          "doubleRequired": [
+            "ITC3409",
+            "ITC3604",
+            "ITC4605",
+            "ITC3410",
+            "ITC1912",
+            "ITC2905"
+          ],
+          "minorRequired": [
+            "ITC3409",
+            "ITC3604",
+            "ITC4605",
+            "ITC3410"
+          ],
+          "doubleReviewReason": "이산수학·선형대수는 필수 선수과목입니다. 전공기초 학점의 복수전공 39학점 포함 여부는 확인이 필요하며 여기서는 전공학점에 중복 합산하지 않습니다."
+        }
+      ]
+    },
+    {
+      "department": "금융투자학과",
+      "entryFrom": 2022,
+      "entryThrough": 2026,
+      "primaryDoubleMinimum": 39,
+      "primaryMinorMinimum": 48,
+      "doubleMinimum": 39,
+      "minorMinimum": null,
+      "requiresAdmission": false,
+      "periods": []
+    }
+  ]
+}

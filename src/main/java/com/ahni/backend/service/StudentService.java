@@ -100,6 +100,12 @@ public class StudentService {
             request.doubleMajorDepartmentEntityId(),
             request.minorDepartmentEntityId()
         );
+        if ((request.doubleMajorAdmissionYear() != null || request.doubleMajorAdmissionTerm() != null) && request.doubleMajorDepartmentEntityId() == null
+            || (request.minorAdmissionYear() != null || request.minorAdmissionTerm() != null) && request.minorDepartmentEntityId() == null)
+            throw new IllegalArgumentException("합격 시점을 입력할 복수·부전공 학과를 선택해 주세요.");
+        if (Boolean.TRUE.equals(request.clearDoubleMajorAdmission()) && (request.doubleMajorAdmissionYear() != null || request.doubleMajorAdmissionTerm() != null)
+            || Boolean.TRUE.equals(request.clearMinorAdmission()) && (request.minorAdmissionYear() != null || request.minorAdmissionTerm() != null))
+            throw new IllegalArgumentException("합격 시점 입력과 삭제를 동시에 요청할 수 없습니다.");
         List<StudentMajor> active = studentMajorRepository
             .findAllByStudentAndDeletedAtIsNull(student);
         List<StudentMajor> retained = new ArrayList<>();
@@ -123,6 +129,16 @@ public class StudentService {
 
         List<StudentMajor> result = new ArrayList<>(retained);
         result.addAll(created);
+        for (StudentMajor major : result) {
+            if (major.getMajorType() == MajorType.DOUBLE_MAJOR) {
+                if (Boolean.TRUE.equals(request.clearDoubleMajorAdmission())) major.clearAdmissionPeriod();
+                else major.setAdmissionPeriod(request.doubleMajorAdmissionYear(), request.doubleMajorAdmissionTerm());
+            }
+            if (major.getMajorType() == MajorType.MINOR) {
+                if (Boolean.TRUE.equals(request.clearMinorAdmission())) major.clearAdmissionPeriod();
+                else major.setAdmissionPeriod(request.minorAdmissionYear(), request.minorAdmissionTerm());
+            }
+        }
         return toResponse(student, result);
     }
 
@@ -180,6 +196,8 @@ public class StudentService {
             .ofNullable(departments.get(MajorType.PRIMARY))
             .orElseThrow(() -> new IllegalStateException("학생의 주전공을 찾을 수 없습니다."));
 
+        var doubleMajor = majors.stream().filter(m -> m.getMajorType() == MajorType.DOUBLE_MAJOR).findFirst().orElse(null);
+        var minor = majors.stream().filter(m -> m.getMajorType() == MajorType.MINOR).findFirst().orElse(null);
         return new StudentProfileResponse(
             student.getEntityId(),
             student.getEmail(),
@@ -189,7 +207,9 @@ public class StudentService {
             departments.get(MajorType.MINOR),
             student.getAdmissionYear(),
             student.getEnrollmentStatus(),
-            student.getAccountStatus()
+            student.getAccountStatus(),
+            doubleMajor == null ? null : doubleMajor.getAdmissionYear(), doubleMajor == null ? null : doubleMajor.getAdmissionTerm(),
+            minor == null ? null : minor.getAdmissionYear(), minor == null ? null : minor.getAdmissionTerm()
         );
     }
 
